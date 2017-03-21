@@ -1,0 +1,17 @@
+* Can run any version of the Doom IWADs without crashes
+* Will play `demo4` if found
+* You can specify the IWAD you want using `-iwad`
+* The READ THIS menu or F1 won't crash The Ultimate Doom
+* Can load maps from MAP35 to MAP40 (no music index error)
+* Sound fixed on Doom II MAP08
+* No joystick support
+* Better floor rendering
+* Don't lockup when too much lumps are loaded
+* SSG firing frame fixed
+* The chaingun making two sounds firing a single bullet fixed
+* Respawn fog at wrong location fixed
+* Unknown mapthings are ignored so maps with invalid things can be loaded
+* Crash when trying to open a single-sided linedef "door" was fixed
+* "Picked up a medikit that you REALLY need!" fixed
+* Dead playing don't make the 'oof' sound after falling
+* Arch-Vile fire spawned at the wrong location

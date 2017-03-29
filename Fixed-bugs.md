@@ -15,3 +15,4 @@
 * "Picked up a medikit that you REALLY need!" fixed
 * Dead playing don't make the 'oof' sound after falling
 * Arch-Vile fire spawned at the wrong location fixed
+* Sound pitch is now working

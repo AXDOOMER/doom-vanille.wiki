@@ -16,3 +16,4 @@
 * Dead playing don't make the 'oof' sound after falling
 * Arch-Vile fire spawned at the wrong location fixed
 * Sound pitch is now working
+* Support for newschool deathmatch (Deathmatch 3.0) using `-dm3`

@@ -17,3 +17,4 @@
 * Arch-Vile fire spawned at the wrong location fixed
 * Sound pitch is now working
 * Support for newschool deathmatch (Deathmatch 3.0) using `-dm3`
+* Hide par times in Final Doom because they are irrelevant

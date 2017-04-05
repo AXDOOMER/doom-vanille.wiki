@@ -18,3 +18,4 @@
 * Sound pitch is now working
 * Support for newschool deathmatch (Deathmatch 3.0) using `-dm3`
 * Hide par times in Final Doom because they are irrelevant
+* Display an error message when there are too many scrolling walls

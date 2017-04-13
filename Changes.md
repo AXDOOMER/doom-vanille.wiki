@@ -5,7 +5,7 @@
 * Can load maps from MAP35 to MAP40 (no music index error)
 * Sound fixed on Doom II MAP08
 * No joystick support
-* Better floor rendering
+* Better floor and ceiling rendering
 * Don't lockup when too much lumps are loaded
 * SSG firing frame fixed
 * The chaingun making two sounds firing a single bullet fixed
@@ -19,3 +19,4 @@
 * Support for newschool deathmatch (Deathmatch 3.0) using `-dm3`
 * Hide par times in Final Doom because they are irrelevant
 * Display an error message when there are too many scrolling walls
+* Fix I_Error messages not being displayed and locking up the game

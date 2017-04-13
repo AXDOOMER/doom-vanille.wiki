@@ -1,5 +1,5 @@
 Welcome to the doom-vanille wiki!
 
 * [[Supported IWADs|Supported-IWADs]]
-* [[Fixed bugs|Fixed-bugs]]
+* [[Bug fixes and improvements|Changes]]
 * [[DOS extender|DOS-extender]]

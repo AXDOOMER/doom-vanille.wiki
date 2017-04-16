@@ -1,5 +1,5 @@
 * Can run any version of the Doom IWADs without crashes
-* Will play `demo4` if found
+* Will play `demo4` if found but will not crash if it's missing
 * You can specify the IWAD you want using `-iwad`
 * The READ THIS menu or F1 won't crash The Ultimate Doom
 * Can load maps from MAP35 to MAP40 (no music index error)
@@ -20,3 +20,4 @@
 * Hide par times in Final Doom because they are irrelevant
 * Display an error message when there are too many scrolling walls
 * Fix I_Error messages not being displayed and locking up the game
+* Alternative Final Doom compatibility using `-alt`

@@ -11,7 +11,7 @@
 * The chaingun making two sounds firing a single bullet fixed
 * Respawn fog at wrong location fixed
 * Unknown mapthings are ignored so maps with invalid things can be loaded
-* Crash when trying to open a single-sided linedef "door" was fixed
+* Crash when trying to open a single-sided "door" linedef was fixed
 * "Picked up a medikit that you REALLY need!" fixed
 * Dead players don't make the 'oof' sound after falling
 * Arch-Vile fire spawned at the wrong location fixed

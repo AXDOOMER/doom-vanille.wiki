@@ -4,3 +4,4 @@ Welcome to the doom-vanille wiki!
 * [[Bug fixes and improvements|Changes]]
 * [[DOS extender|DOS-extender]]
 * [[Extended limits|Plus-version]]
+* [[How to make it more like Doom95|Making-it-more-like-Doom95]]

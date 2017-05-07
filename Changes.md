@@ -20,4 +20,4 @@
 * Hide par times in Final Doom because they are irrelevant
 * Display an error message when there are too many scrolling walls
 * Fix I_Error messages not being displayed and locking up the game
-* Alternative Final Doom compatibility using `-alt`
+* Alternative Final Doom compatibility using `-altfinal`

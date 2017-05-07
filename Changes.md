@@ -15,7 +15,7 @@
 * "Picked up a medikit that you REALLY need!" fixed
 * Dead players don't make the "oof" sound after falling
 * Arch-Vile fire spawned at the wrong location fixed
-* Sound pitch is now working and can be activated with `-sndpitch`
+* Sound pitch is now working and can be activated with `-pitch`
 * Support for newschool deathmatch (Deathmatch 3.0) using `-dm3`
 * Hide par times in Final Doom because they are irrelevant
 * Display an error message when there are too many scrolling walls

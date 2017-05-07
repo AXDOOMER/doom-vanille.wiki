@@ -21,3 +21,4 @@
 * Display an error message when there are too many scrolling walls
 * Fix I_Error messages not being displayed and locking up the game
 * Alternative Final Doom compatibility using `-altfinal`
+* You can use `-mb` to change the maximum memory that Doom will allocate

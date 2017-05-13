@@ -3,12 +3,10 @@
 * You can specify the IWAD you want using `-iwad`
 * The READ THIS menu or F1 won't crash The Ultimate Doom
 * Can load maps from MAP35 to MAP40 (no music index error)
-* Sound fixed on Doom II MAP08
 * No joystick support
 * Better floor and ceiling rendering
 * Don't lockup when too much lumps are loaded
 * SSG firing frame fixed
-* The chaingun making two sounds firing a single bullet fixed
 * Respawn fog at wrong location fixed
 * Unknown mapthings are ignored so maps with invalid things can be loaded
 * Crash when trying to open a single-sided "door" linedef was fixed
@@ -22,3 +20,5 @@
 * Fix I_Error messages not being displayed and locking up the game
 * Alternative Final Doom compatibility using `-altfinal`
 * You can use `-mb` to change the maximum memory that Doom will allocate
+* Doesn't crash when mouse sensitivity is higher than 30
+* Sector tag 666 works correctly when a boss dies

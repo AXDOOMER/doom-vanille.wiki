@@ -1,4 +1,4 @@
-The list of the increased limits:
+List of the increased limits:
 
 |limit        |old   |new    |factor|
 |-------------|------|-------|------|
@@ -10,6 +10,4 @@ The list of the increased limits:
 |MAXLINEANIMS |64    |16384  |*256  |
 |MAXOPENINGS  |16384 |65536  |*4    |
 
-Note: If the saved game is larger than the original size limit, then you may hear a sound glitch. If it's really too big, then the game may even freeze, but rare are the levels that will cause this. 
-
-If you ever encounter a WAD on which you can reach the extended limits (except MAXVISSPRITES because it's too easy with NUTS.WAD), send it to me. Thanks. 
+Doom-plus is available from [here](http://prboom-plus.sourceforge.net/).

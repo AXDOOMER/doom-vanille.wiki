@@ -5,3 +5,4 @@ Welcome to the doom-vanille wiki!
 * [[DOS extender|DOS-extender]]
 * [[Extended limits|Plus-version]]
 * [[How to make it more like Doom95|Making-it-more-like-Doom95]]
+* [[The license that covers Doom Vanille|License]]

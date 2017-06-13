@@ -22,3 +22,4 @@
 * You can use `-mb` to change the maximum memory that Doom will allocate
 * Doesn't crash when mouse sensitivity is higher than 30
 * Sector tag 666 works correctly when a boss dies
+* Internal demos will not desync because of revenants
